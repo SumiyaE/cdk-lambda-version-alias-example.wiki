@@ -28,4 +28,7 @@
 
 また、めんどくさいのが、とりあえずcommitをすれば良いわけではなく、「lambdaのコードに更新を加えないといけない」。
 と思っていたが本当だろうか？lambdaの設定を変更しても良い？であれば「lambdaになんらかの変更を加えなければいけない」が正しい表現になるのかな？
+→yes
+lambdaのnode versionを変更しただけでも新規versionは発行可能だった。つまり、「lambdaになんらかの変更を加えなければversionは発行できない」が正しい表現になる。
+また、それを裏付ける根拠として[こちらのブログ記事](https://blog.hey3.dev/posts/aws-cdk-lambda-version-persist-with-alias)でも、lambdaのdescriptionを変更する手段をとっている。
 
