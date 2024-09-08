@@ -17,12 +17,12 @@
 > 以下のように、二つ同時にversionを発行しようとした場合、cdk deployに失敗します。
 > ```ts
 >     // lambdaの現在のバージョンを発行
-    const lambdaOldVersion = new Version(this, 'CdkLambdaVersionAliasExampleVersionOld', {
-      lambda: lambda
-    })
-    // // lambdaの新しいバージョンを発行
-    // const lambdaNewVersion =  new Version(this, 'CdkLambdaVersionAliasExampleVersionNew', {
-    //   lambda: lambda
-    // })
+>    const lambdaOldVersion = new Version(this, 'CdkLambdaVersionAliasExampleVersionOld', {
+>      lambda: lambda
+>    })
+>   // // lambdaの新しいバージョンを発行
+>    // const lambdaNewVersion =  new Version(this, 'CdkLambdaVersionAliasExampleVersionNew', {
+>    //   lambda: lambda
+>    // })
 
 
