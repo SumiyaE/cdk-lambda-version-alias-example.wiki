@@ -3,7 +3,7 @@
 
 
 > [!WARNING]
-### Aliasに加重設定を加える場合、＄LatestはVersionに指定できない
+> ### Aliasに加重設定を加える場合、＄LatestはVersionに指定できない
 cdk deployを実行しようとすると、以下のように弾かれてしまう。
 > ```shell 
 > 4:45:13 PM | UPDATE_FAILED        | AWS::Lambda::Alias              | CdkLambdaVersionAl...ampleAlias6E7DC8B0
