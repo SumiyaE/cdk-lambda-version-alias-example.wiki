@@ -15,7 +15,6 @@
 > [!WARNING]
 > ### Lambda Versionは一つのコードに対して二つ以上発行することはできない
 > 以下のように、二つ同時にversionを発行しようとした場合、cdk deployに失敗します。
-
 > ```ts
 >     // lambdaの現在のバージョンを発行
     const lambdaOldVersion = new Version(this, 'CdkLambdaVersionAliasExampleVersionOld', {
