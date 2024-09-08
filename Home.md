@@ -33,6 +33,8 @@ lambdaのnode versionを変更しただけでも新規versionは発行可能だ�
 また、それを裏付ける根拠として[こちらのブログ記事](https://blog.hey3.dev/posts/aws-cdk-lambda-version-persist-with-alias)でも、lambdaのdescriptionを変更する手段をとっている。
 
 [current version]がなかなか使えそう。lambdaに更新があった時のみ、バージョンを再発行してくれるような挙動になっている。
+
+```ts
     /**
      * Returns a `lambda.Version` which represents the current version of this
      * Lambda function. A new version will be created every time the function's
@@ -42,4 +44,5 @@ lambdaのnode versionを変更しただけでも新規versionは発行可能だ�
      * prop when initializing the `lambda.Function`.
      */
     get currentVersion(): Version;
+```
 
