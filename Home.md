@@ -32,3 +32,5 @@
 lambdaのnode versionを変更しただけでも新規versionは発行可能だった。つまり、「lambdaになんらかの変更を加えなければversionは発行できない」が正しい表現になる。
 また、それを裏付ける根拠として[こちらのブログ記事](https://blog.hey3.dev/posts/aws-cdk-lambda-version-persist-with-alias)でも、lambdaのdescriptionを変更する手段をとっている。
 
+[current version]がなかなか使えそう。lambdaに更新があった時のみ、バージョンを再発行してくれるような挙動になっている。
+
